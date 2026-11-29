@@ -1,0 +1,1 @@
+export { ToolImage } from './ToolImage';

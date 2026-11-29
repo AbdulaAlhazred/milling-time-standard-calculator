@@ -1,0 +1,6 @@
+{
+  "name": "Milling Time Standard Calculator",
+  "description": "Automation of time standard calculations for milling operations: cutting regime computation, piece and piece-calculation time norms, and 8 laboratory reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
