@@ -11,7 +11,7 @@ import {
   ThemeProvider,
 } from '@mui/material';
 import { ChangeEvent, useMemo, useRef, useState } from 'react';
-import { Content, Header, ReportsModal } from './Components';
+import { Content, Header } from './Components';
 import { calculationPresets } from './Dictionaries';
 import { CalculationInputState, PresetExample } from './types';
 import { calculateTimeStandard } from './utils/calculateTimeStandard';
@@ -42,7 +42,6 @@ export default function App() {
   const [inputState, setInputState] = useState<CalculationInputState>(
     calculationPresets[0].inputs
   );
-  const [reportsOpen, setReportsOpen] = useState(false);
   const [notice, setNotice] = useState<{
     message: string;
     severity: 'success' | 'error';
@@ -130,7 +129,6 @@ export default function App() {
         <Header
           onOpenCalculation={handleOpenClick}
           onSaveCalculation={handleSaveCalculation}
-          onOpenReports={() => setReportsOpen(true)}
         />
         <Content
           input={inputState}
@@ -145,11 +143,6 @@ export default function App() {
           accept=".json,application/json"
           style={{ display: 'none' }}
           onChange={handleFileChange}
-        />
-
-        <ReportsModal
-          open={reportsOpen}
-          onClose={() => setReportsOpen(false)}
         />
 
         <Snackbar

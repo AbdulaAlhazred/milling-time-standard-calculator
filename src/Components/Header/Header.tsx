@@ -5,21 +5,17 @@ import { HeaderProps, MenuItem } from './types';
 const menuItems: Array<MenuItem> = [
   { id: 'openFile', title: 'Открыть расчёт' },
   { id: 'saveFile', title: 'Сохранить расчёт' },
-  { id: 'reports', title: '8 отчётов' },
 ];
 
 export const Header: FC<HeaderProps> = ({
   onOpenCalculation,
   onSaveCalculation,
-  onOpenReports,
 }) => {
   const handleMenuClick = (id: MenuItem['id']) => {
     if (id === 'openFile') {
       onOpenCalculation();
     } else if (id === 'saveFile') {
       onSaveCalculation();
-    } else if (id === 'reports') {
-      onOpenReports();
     }
   };
 
@@ -67,14 +63,13 @@ export const Header: FC<HeaderProps> = ({
             <Button
               key={mi.id}
               onClick={() => handleMenuClick(mi.id)}
-              variant={mi.id === 'reports' ? 'contained' : 'text'}
+              variant="text"
               size="small"
               sx={{
                 color: '#FFFFFF',
-                backgroundColor: mi.id === 'reports' ? '#1D4ED8' : 'transparent',
+                backgroundColor: 'transparent',
                 '&:hover': {
-                  backgroundColor:
-                    mi.id === 'reports' ? '#1E40AF' : 'rgba(255, 255, 255, 0.1)',
+                  backgroundColor: 'rgba(255, 255, 255, 0.1)',
                 },
                 textTransform: 'none',
                 fontWeight: 500,

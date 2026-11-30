@@ -4,7 +4,6 @@ export { Content } from './Content';
 export { Header } from './Header';
 export { MachineParams } from './MachineParams';
 export { ProcessingParams } from './ProcessingParams';
-export { ReportsModal } from './ReportsModal';
 export { TimeNormResults } from './TimeNormResults';
 export { ToolImage } from './ToolImage';
 export { ToolParams } from './ToolParams';

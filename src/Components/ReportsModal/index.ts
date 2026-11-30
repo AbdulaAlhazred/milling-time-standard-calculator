@@ -1,1 +1,0 @@
-export { ReportsModal } from './ReportsModal';
